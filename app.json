@@ -1,7 +1,7 @@
 {
   "id": "tileserver-gl",
-  "recipe": "tileserver-gl-v1",
-  "version": "5.7.0.1",
+  "recipe": "tileserver-gl-v2",
+  "version": "5.7.0.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-tileserver-gl#readme",
   "official": "https://github.com/maptiler/tileserver-gl",
@@ -13,21 +13,21 @@
       "auth": "MapTiler and TileServer GL contributors",
       "descript": "Serve raster and vector map tiles from archives stored on your NAS.",
       "important": "Map preview and tile API on NAS loopback port 19185. Back up your tile archives and configuration.",
-      "release_note": "First TOS release with a persistent tile directory and an offline raster sample."
+      "release_note": "Declare the image's non-root runtime user in Compose."
     },
     "zh-cn": {
       "name": "TileServer GL",
       "auth": "MapTiler 与 TileServer GL 贡献者",
       "descript": "从 NAS 上的瓦片归档提供栅格和矢量地图瓦片。",
       "important": "地图预览和瓦片 API 绑定 NAS 本机回环端口 19185。请备份瓦片归档和配置。",
-      "release_note": "首次发布 TOS 版本，提供持久化瓦片目录和离线栅格示例。"
+      "release_note": "在 Compose 中明确指定镜像的非 root 运行用户。"
     },
     "zh-hk": {
       "name": "TileServer GL",
       "auth": "MapTiler 與 TileServer GL 貢獻者",
       "descript": "透過 NAS 上的圖磚封存檔提供點陣及向量地圖圖磚。",
       "important": "地圖預覽和圖磚 API 綁定 NAS 本機迴環連接埠 19185。請備份圖磚封存檔及設定。",
-      "release_note": "首次發佈 TOS 版本，提供持久化圖磚目錄及離線點陣範例。"
+      "release_note": "在 Compose 中明確指定映像的非 root 執行使用者。"
     }
   }
 }
